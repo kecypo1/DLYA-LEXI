@@ -1,0 +1,19 @@
+{
+    "\u0445\u0443\u0435\u0442\u0430": [
+        {
+            "condition": {
+                "target_state": "\u0436\u0438\u0432\u0430",
+                "min_hp": 0.5,
+                "max_hp": 100.0,
+                "min_mp": null,
+                "max_mp": null,
+                "name": null,
+                "is_player": false
+            },
+            "action": {
+                "command": "1",
+                "cooldown": 0.5
+            }
+        }
+    ]
+}

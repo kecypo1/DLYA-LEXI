@@ -1,0 +1,10 @@
+mss
+numpy
+opencv-python
+Pillow
+pyautogui
+pytesseract
+pyserial
+ultralytics
+paddlepaddle==2.6.1
+paddleocr

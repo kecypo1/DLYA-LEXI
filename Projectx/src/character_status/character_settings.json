@@ -1,0 +1,16 @@
+{
+  "hp_color": [
+    16,
+    26,
+    119
+  ],
+  "mana_color": [
+    132,
+    55,
+    5
+  ],
+  "tolerance": 25,
+  "hp_percent": 98.7012987012987,
+  "mana_percent": 98.05194805194806,
+  "alive": true
+}

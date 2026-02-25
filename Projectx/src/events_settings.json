@@ -1,0 +1,41 @@
+{
+  "no_target_command": [
+    "F11"
+  ],
+  "ignore_players": true,
+  "ignore_players_command": "F12",
+  "dead_target_command": [
+    "F12"
+  ],
+  "alive_target_command": [
+    "F9",
+    "F10",
+    "F8"
+  ],
+  "cooldown_sec": 0.5,
+  "spoil_enabled": false,
+  "spoil_key": "F1",
+  "sweep_key": "F2",
+  "far_target_command": [
+    "F12"
+  ],
+  "hp_stable_threshold_sec": 4.0,
+  "hp_change_epsilon": 0.1,
+  "far_transient": true,
+  "active_detector": "scryde_like",
+  "scryde_like": {
+    "template_path": "E:/Projectx/CROSS.png",
+    "template_threshold": 0.5,
+    "cp_full_hex": "#008080",
+    "cp_empty_hex": "#008080",
+    "color_tolerance": 2
+  },
+  "pixel_ratio": {
+    "forced_dead_substring": "improved;barda;shaka;baby;cougar;Wren;Kain;Oscar;Lyeth;weather;Treasure;Chest;Fianna;Arinel;Fenralith;Cuthalion;PaTrOnUm;Patron;SERVANT;enhansed;enchansed;Enhanced;Enchanced",
+    "template_path": "E:/Projectx/Cross1.png",
+    "template_threshold": 0.7,
+    "hp_full_hex": "18, 29, 126",
+    "hp_bg_hex": "34, 38, 60",
+    "color_tolerance": 6
+  }
+}
